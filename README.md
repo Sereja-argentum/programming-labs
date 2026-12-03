@@ -497,3 +497,12 @@ python3 -c "from mergesort import merge_sort2, merge_sort4; print(merge_sort2([5
 переключение не трогает файлы, а слияние сводится к поиску общего предка и
 объединению изменений; если обе ветки правили одно место — нужно ручное
 разрешение конфликта.
+
+---
+
+## Как проверить
+
+```bash
+gcc -Wall -o /tmp/sort sort.c && /tmp/sort
+python3 -c "from mergesort import merge_sort2, merge_sort4; print(merge_sort2([3, 1, 2]), merge_sort4([3, 1, 2]))"
+```
