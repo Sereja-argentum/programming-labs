@@ -15,3 +15,5 @@ void insertion_sort(int a[], int n)
 }
 
 /* TODO: add main() and a usage example */
+
+/* Second change, left unstaged on purpose */
