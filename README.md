@@ -2,7 +2,7 @@
 
 **Среда:** Linux Mint 22.3, git 2.43.0, терминал XFCE.
 **Рабочая папка:** `lab9_git` (репозиторий), отчёт — этот `README.md`.
-**Удалённый репозиторий:** https://github.com/sergey281219-lang/lab9_git
+**Удалённый репозиторий:** https://github.com/Sereja-argentum/lab9_git
 
 В работе выполнены все пункты задания: базовая работа с индексом и коммитами,
 ветки, `git diff` / `git diff --staged`, fast-forward merge и два merge-конфликта
